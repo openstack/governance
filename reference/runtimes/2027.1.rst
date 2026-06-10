@@ -37,7 +37,7 @@ without a solid reason.
 Based on the criteria above, all Python-based projects must target and test
 against, at a minimum:
 
-* Python 3.11
+* Python 3.11 (oldest supported upstream release)
 
   Python 3.11 is the minimum supported version for 2027.1. Supporting
   Python 3.11 does not require full tempest testing, but py311 unit tests
@@ -61,17 +61,16 @@ against, at a minimum:
   default on Ubuntu 26.04, our primary tested distribution. Full tempest
   testing coverage is expected on this version.
 
-* Python 3.15 (expected release October 2026)
+* Python 3.15 (released October 2026)
 
-  Testing with Python 3.15 is not mandatory for the 2027.1 release.
+  Testing with Python 3.15 is not mandatory for the 2027.1 release but is
+  strongly encouraged. Clients and libraries in particular should mandate
+  testing against this version where possible. Python 3.15 testing will be
+  required in a future release.
 
-  .. warning::
+* Python 3.16 (expected release October 2027)
 
-     Project teams should begin testing with Python 3.15 in this cycle,
-     starting with linting and unit test jobs and extending to end-to-end
-     tempest jobs where possible. Incompatibilities should be identified
-     and fixed early. Python 3.15 will likely become mandatory in a future
-     release.
+  Testing with Python 3.16 pre-release is not mandatory for the 2027.1 release.
 
 More details on Python requirements can be found in :ref:`pti-python`.
 
