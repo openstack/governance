@@ -18,6 +18,7 @@ Champion
 ========
 
 - Hervé Beraud <hberaud@redhat.com> (hberaud)
+- Daniel Bengtsson <dbengt@redhat.com> (damani)
 
 Gerrit Topic
 ============
